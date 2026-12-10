@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Lion Boss Life Simulator</title>
+    <meta name="description" content="Privacy Policy for Lion Boss Life Simulator developed by Klyrosoft. What data the game collects, why, and the choices you have.">
+    <meta name="robots" content="index, follow">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+            --text-primary: #e6edf3;
+            --text-secondary: #8b949e;
+            --accent: #388bfd;
+            --accent-glow: rgba(56, 139, 253, 0.15);
+            --badge-bg: #1f242c;
+            --badge-border: #388bfd40;
+            --code-bg: #21262d;
+            --success-color: #3fb950;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.65;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .header-badge {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            background-color: var(--badge-bg);
+            border: 1px solid var(--badge-border);
+            padding: 0.3rem 0.8rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            line-height: 1.25;
+        }
+
+        .meta-info {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .meta-info span strong {
+            color: var(--text-primary);
+        }
+
+        nav.toc {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+        }
+
+        nav.toc h2 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        nav.toc ol {
+            padding-left: 1.25rem;
+            columns: 2;
+            column-gap: 2rem;
+        }
+
+        nav.toc li {
+            margin-bottom: 0.4rem;
+            font-size: 0.92rem;
+        }
+
+        nav.toc a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        nav.toc a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        section.card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul, ol {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight-box {
+            background-color: rgba(56, 139, 253, 0.08);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .highlight-box.success {
+            background-color: rgba(63, 185, 80, 0.08);
+            border-left-color: var(--success-color);
+        }
+
+        code {
+            font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+            background-color: var(--code-bg);
+            padding: 0.15rem 0.4rem;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #f0883e;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            font-size: 0.92rem;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 0.75rem 1rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: #21262d;
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        td {
+            background-color: #161b22;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 3rem;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+            padding: 1rem 0;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem 0.5rem;
+            }
+
+            header, section.card, nav.toc {
+                padding: 1.5rem 1.25rem;
+            }
+
+            h1 {
+                font-size: 1.7rem;
+            }
+
+            nav.toc ol {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p>This privacy policy applies to the mobile game application <strong>Lion Boss Life Simulator</strong> (Package ID: <code>com.klyrosoft.sherulifesimulation</code>) published by <strong>Klyrosoft</strong>.</p>
+            <div class="meta-info">
+                <span><strong>Developer:</strong> Klyrosoft</span>
+                <span><strong>Application:</strong> Lion Boss Life Simulator</span>
+                <span><strong>Effective Date:</strong> December 10, 2026</span>
+            </div>
+        </header>
+
+        <nav class="toc" aria-label="Table of Contents">
+            <h2>Table of Contents</h2>
+            <ol>
+                <li><a href="#introduction">Introduction & Scope</a></li>
+                <li><a href="#account-data">Sign-In & Account Information</a></li>
+                <li><a href="#data-collected">Information Collected Automatically</a></li>
+                <li><a href="#local-storage">Game Progress & Cloud Save</a></li>
+                <li><a href="#permissions">Android App Permissions</a></li>
+                <li><a href="#third-parties">Third-Party Services</a></li>
+                <li><a href="#children">Children's Privacy (COPPA)</a></li>
+                <li><a href="#user-rights">Your Rights & Choices (GDPR / CCPA)</a></li>
+                <li><a href="#security">Data Security & Retention</a></li>
+                <li><a href="#changes">Changes to This Policy</a></li>
+                <li><a href="#contact">Contact Information</a></li>
+            </ol>
+        </nav>
+
+        <main>
+            <section id="introduction" class="card">
+                <h2>1. Introduction & Scope</h2>
+                <p>Klyrosoft ("we", "our", or "us") respects your privacy. This Privacy Policy explains what information is collected, how it is used and what choices you have when you download, install and play <strong>Lion Boss Life Simulator</strong> on Android devices.</p>
+                <div class="highlight-box success">
+                    <strong>The short version:</strong> you can play as a guest, or sign in with Google or email to back up your progress. The game uses Google Firebase for sign-in, cloud saves, crash reports and usage statistics, Google AdMob for ads, and Google Play for optional subscriptions. We do not sell your personal information.
+                </div>
+            </section>
+
+            <section id="account-data" class="card">
+                <h2>2. Sign-In & Account Information</h2>
+                <p>Signing in is optional. Accounts are handled by Google Firebase Authentication:</p>
+                <ul>
+                    <li><strong>Guest (default):</strong> an anonymous account ID is created. No name or email address is collected.</li>
+                    <li><strong>Google:</strong> we receive your Google account's user ID, display name, email address and profile photo link.</li>
+                    <li><strong>Email and password:</strong> we receive your email address. Your password is handled by Firebase Authentication; we never see it.</li>
+                </ul>
+                <p><strong>Player profile:</strong> you can choose a username and avatar colour. If you are signed in and turn on <em>Keep my profile in the cloud</em>, we also store your username, avatar, country (from your phone's region setting), Google name, email address and photo link, account type, level, chapter, missions completed, play time, number of sessions, favourite vehicle and weapon, VIP plan, first and last play dates, app version, phone model and Android version. This is off until you turn it on.</p>
+                <p><strong>Feedback:</strong> if you use <em>Send feedback</em>, we store your message with your account ID, app version, phone model, Android version, number of missions completed and the time you sent it.</p>
+                <p>We do <strong>not</strong> collect your precise location, contacts, camera, microphone, photos, SMS messages, biometric data or payment card details.</p>
+            </section>
+
+            <section id="data-collected" class="card">
+                <h2>3. Information Collected Automatically</h2>
+                <p>While you play, the following information is processed automatically:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data Category</th>
+                            <th>Description</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Device Specifications</strong></td>
+                            <td>Device model, CPU/GPU, RAM, screen resolution and Android version.</td>
+                            <td>To choose graphics quality and frame-rate settings that suit your phone.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Crash &amp; Diagnostic Data</strong></td>
+                            <td>Crash logs and stack traces (Google Firebase Crashlytics).</td>
+                            <td>To find and fix bugs and improve stability.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Gameplay Analytics</strong></td>
+                            <td>Events such as missions started, completed or failed, chapters, story choices, level-ups, wanted-level peaks, arrests, deaths, and one performance sample (frame rate, memory, graphics setting) per session (Google Firebase Analytics, linked to an app-instance ID, not your name).</td>
+                            <td>To understand how the game is played and where it needs improving.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Player Attributes</strong></td>
+                            <td>Level, chapter, missions completed, play-time range, number of sessions, favourite vehicle and weapon, country, account type and VIP plan (Google Firebase Analytics).</td>
+                            <td>To understand how different groups of players use the game.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Advertising Data</strong></td>
+                            <td>The Android advertising ID, IP address (approximate location), device and app information, and ad interactions (Google AdMob).</td>
+                            <td>To show ads, measure them and prevent fraud.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Crash and usage reporting can be switched off at any time in the game under <em>Settings &gt; Share usage and crash data</em>.</p>
+            </section>
+
+            <section id="local-storage" class="card">
+                <h2>4. Game Progress & Cloud Save</h2>
+                <p>Your game progress (missions, unlocked vehicles and weapons, inventory, cash, upgrades and settings) is saved on your device.</p>
+                <ul>
+                    <li><strong>Guests:</strong> progress stays on your device and is not uploaded.</li>
+                    <li><strong>Signed in with Google or email:</strong> your saved game is also backed up automatically to Google Cloud Firestore under your account ID, so you can restore it on another phone.</li>
+                </ul>
+                <p>Uninstalling the game or clearing its data in Android settings removes the copy on your device. A cloud backup stays until you ask us to delete it.</p>
+            </section>
+
+            <section id="permissions" class="card">
+                <h2>5. Android App Permissions</h2>
+                <p>The game does not ask for your location, contacts, camera, microphone, photos or files. The permissions it uses are:</p>
+                <ul>
+                    <li><code>POST_NOTIFICATIONS</code>: optional reminders, such as your daily reward. On Android 13 and later, Android asks you first. You can turn reminders off in the game's Settings or in Android settings.</li>
+                    <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: sign-in, cloud save, crash reports, analytics, purchases and ads.</li>
+                    <li><code>com.android.vending.BILLING</code>: optional subscriptions through Google Play.</li>
+                    <li><code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code>: let Google AdMob and Google Analytics use the advertising ID and Android's ad services to show and measure ads.</li>
+                    <li><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code> and Google Play install-referrer / services access: used by Google's libraries to run reliably.</li>
+                </ul>
+            </section>
+
+            <section id="third-parties" class="card">
+                <h2>6. Third-Party Services</h2>
+                <p>The game is built with the Unity 6 engine and uses the following services, each under its own privacy policy:</p>
+                <ul>
+                    <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Analytics, Crashlytics): sign-in, cloud saves, profiles, feedback, usage statistics and crash reports. See the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase privacy information</a>.</li>
+                    <li><strong>Google AdMob</strong>: optional rewarded ads and occasional full-screen ads. In the EU, UK and Switzerland a consent form from Google's User Messaging Platform asks about ad data use before any ad is requested. See <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">how Google uses data in AdMob</a>.</li>
+                    <li><strong>Google Play Services &amp; Google Sign-In:</strong> app distribution, integrity checks and Google account sign-in. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+                    <li><strong>Google Play Billing:</strong> handles optional VIP subscriptions. Google processes the payment; we receive confirmation of the purchase, not your card details. You can manage or cancel in Google Play.</li>
+                    <li><strong>Unity Technologies:</strong> the engine runtime may collect anonymous hardware information and crash telemetry. See the <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.</li>
+                </ul>
+                <p>Watching a rewarded ad is always your choice: it is offered for a bonus (such as cash, health, ammo or a weapon unlock) and the game never requires it to play.</p>
+            </section>
+
+            <section id="children" class="card">
+                <h2>7. Children's Privacy (COPPA / GDPR-K Compliance)</h2>
+                <p>Lion Boss Life Simulator contains stylized crime-action content and is not directed at children under 13 (or under 16 in the European Economic Area). We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has signed in or provided information, please contact us and we will delete the account and its data.</p>
+            </section>
+
+            <section id="user-rights" class="card">
+                <h2>8. Your Rights & Choices (GDPR / CCPA)</h2>
+                <ul>
+                    <li><strong>Access &amp; portability:</strong> email us to ask what we hold about your account.</li>
+                    <li><strong>Deletion:</strong> email us and we will delete your account and its associated data (cloud save, profile and feedback) within 30 days. You can also delete all local game data by clearing app storage in Android <em>Settings &gt; Apps &gt; Lion Boss Life Simulator &gt; Storage</em>, or by uninstalling the game.</li>
+                    <li><strong>Usage and crash data:</strong> switch it off in the game under <em>Settings &gt; Share usage and crash data</em>.</li>
+                    <li><strong>Ads:</strong> rewarded ads are optional. Where the consent form appears, your choice is respected; you can contact us to withdraw it. You can also reset your advertising ID or opt out of personalised ads in Android <em>Settings &gt; Privacy &gt; Ads</em>.</li>
+                    <li><strong>Sign out:</strong> from the Account screen in the game's main menu.</li>
+                    <li><strong>Opt-out of sale:</strong> we do not sell your personal information.</li>
+                </ul>
+            </section>
+
+            <section id="security" class="card">
+                <h2>9. Data Security & Retention</h2>
+                <p>Data is sent to Google's services over encrypted connections. Account information, cloud saves, profiles and feedback are kept until you ask us to delete them; analytics, crash and advertising data are kept by Google as described in their policies. We take appropriate precautions to protect it, but no method of transmission or storage is completely secure.</p>
+            </section>
+
+            <section id="changes" class="card">
+                <h2>10. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time to reflect changes in our game features, underlying technologies, or regulatory requirements. Any updates will be posted directly to this URL with an updated "Effective Date" at the top of the document. We recommend reviewing this policy periodically.</p>
+            </section>
+
+            <section id="contact" class="card">
+                <h2>11. Contact Information</h2>
+                <p>If you have any questions, inquiries, or feedback regarding this Privacy Policy or our privacy practices, please contact us at:</p>
+                <div class="highlight-box">
+                    <strong>Developer / Publisher:</strong> Klyrosoft<br>
+                    <strong>Application:</strong> Lion Boss Life Simulator (<code>com.klyrosoft.sherulifesimulation</code>)<br>
+                    <strong>Email:</strong> <a href="mailto:support@ergebins.com">support@ergebins.com</a><br>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Klyrosoft. All rights reserved. Lion Boss Life Simulator.</p>
+        </footer>
+    </div>
+</body>
+</html>
